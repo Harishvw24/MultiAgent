@@ -1,35 +1,43 @@
 
  # MultiAgent
 
-Clean, minimal multi-agent chat UI that lets you query multiple LLMs side by side.
+A simple multi-agent chat UI that sends the same prompt to multiple LLMs and shows their replies side by side.
 
-<img width="1874" height="960" alt="image" src="https://github.com/user-attachments/assets/12220264-a562-40ac-960c-ac551157b6d2" />
+## Screenshot
 
+<img width="1874" height="960" alt="MultiAgent UI" src="https://github.com/user-attachments/assets/12220264-a562-40ac-960c-ac551157b6d2" />
 
+## What this does
 
+- Takes one prompt from the user
+- Sends it to multiple AI providers
+- Displays responses in separate cards
 
-## Features
-
-- Side-by-side responses from multiple agents
-- Simple, focused search prompt
-- Responsive layout and smooth UI animations
-
-## Tech Stack
+## Tech stack
 
 - HTML
 - CSS
-- JavaScript
+- JavaScript (vanilla)
 
-## Getting Started
+## Run locally
 
-1. Clone the repo.
+1. Clone this repository.
 2. Open [index.html](index.html) in your browser.
 
-## Configuration
+## Important note about API keys
 
-This project currently calls vendor APIs directly from the browser. For production,
-move those calls to a server (or serverless function) and keep API keys there.
+This project currently calls AI APIs directly from the browser. That means any API key placed in the client code is visible to users.
 
-## Notes
+For production, move all API calls to a backend (or serverless function) and keep your keys there.
 
-- Add a screenshot at `assets/screenshot.png` for the image above.
+## File structure
+
+- [index.html](index.html) - Page structure
+- [style.css](style.css) - Styling
+- [script.js](script.js) - Client-side logic
+
+## Roadmap ideas
+
+- Add loading states per agent card
+- Add error handling UI and retry buttons
+- Add agent selection toggles
