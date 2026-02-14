@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Agent Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="page">
+        <header class="hero">
+            <div class="brand">
+                <div class="brand-text">
+                    <h1>Multi Agent</h1>
+                    <p class="subtitle">Ask once. Compare three distinct answers side by side.</p>
+                </div>
+            </div>
+            <div class="search-panel">
+                <div class="search-bar">
+                    <input type="text" placeholder="Ask anything" id="search-input" autocomplete="off">
+                    <button id="ask-btn" type="button">Ask</button>
+                </div>
+            </div>
+        </header>
+        <main class="agents-grid is-hidden">
+            <section class="agent" id="chatgpt">
+                <div class="agent-header">
+                    <div class="agent-title">
+                        <span class="agent-badge">
+                            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 3.2 7.2 6l-1 5.2 3.8 3.5-1 5.1 3.8-2.4 4 2.4-1-5.1 3.8-3.5L16.8 6 12 3.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                                <path d="M7.2 6 12 9.2 16.8 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <h2>ChatGPT</h2>
+                    </div>
+                </div>
+                <div class="agent-body">
+                    <p id="chatgpt-response" class="response-text">Awaiting prompt.</p>
+                </div>
+            </section>
+            <section class="agent" id="gemini">
+                <div class="agent-header">
+                    <div class="agent-title">
+                        <span class="agent-badge">
+                            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 3.5 14.6 9l5.9.6-4.4 4.1 1.2 5.8-5.3-2.9-5.3 2.9 1.2-5.8-4.4-4.1 5.9-.6L12 3.5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <h2>Gemini</h2>
+                    </div>
+                </div>
+                <div class="agent-body">
+                    <p id="gemini-response" class="response-text">Awaiting prompt.</p>
+                </div>
+            </section>
+            <section class="agent" id="grok">
+                <div class="agent-header">
+                    <div class="agent-title">
+                        <span class="agent-badge">
+                            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M13.5 2.8 4 13.5h6.2L9.4 21l9.6-10.7h-6.2l.7-7.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <h2>Grok</h2>
+                    </div>
+                </div>
+                <div class="agent-body">
+                    <p id="grok-response" class="response-text">Awaiting prompt.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
